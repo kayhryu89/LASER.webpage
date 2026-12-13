@@ -2,6 +2,44 @@
   "schema_version": 1,
   "publications": [
     {
+      "id": "Lee2026StageSpecificMembrane",
+      "type": "journal_article",
+      "title": "Energy Benefits and Optimal Design Characteristics of Two-Stage CO2 Capture with Stage-Specific Membrane Properties",
+      "authors": [
+        {
+          "given": "Seongmin",
+          "family": "Lee"
+        },
+        {
+          "given": "Boram",
+          "family": "Gu"
+        },
+        {
+          "given": "Kyung Hwan",
+          "family": "Ryu"
+        },
+        {
+          "given": "Boeun",
+          "family": "Kim"
+        }
+      ],
+      "journal": "Chemical Engineering Journal",
+      "year": 2026,
+      "status": "under_review",
+      "visibility": "public",
+      "pi_roles": [
+        "corresponding"
+      ],
+      "corresponding_authors": [
+        "Kyung Hwan Ryu",
+        "Boeun Kim"
+      ],
+      "dates": {
+        "submitted": "2026-12-14",
+        "status_updated": "2026-12-14"
+      }
+    },
+    {
       "id": "Kim2026CentralizedMIMO",
       "type": "journal_article",
       "title": "Direct data-driven design of centralized MIMO controllers with a single tuning parameter",
