@@ -2,6 +2,40 @@
   "schema_version": 1,
   "publications": [
     {
+      "id": "Jeong2026FeedCompressionPermeateVacuum",
+      "type": "journal_article",
+      "title": "Energy and membrane area trade-offs between feed compression and permeate vacuum for CO2 separation",
+      "authors": [
+        {
+          "given": "Jae Eun",
+          "family": "Jeong"
+        },
+        {
+          "given": "Boeun",
+          "family": "Kim"
+        },
+        {
+          "given": "Kyung Hwan",
+          "family": "Ryu"
+        }
+      ],
+      "journal": "Applied Chemistry for Engineering",
+      "year": 2026,
+      "status": "under_review",
+      "visibility": "public",
+      "pi_roles": [
+        "corresponding"
+      ],
+      "corresponding_authors": [
+        "Boeun Kim",
+        "Kyung Hwan Ryu"
+      ],
+      "dates": {
+        "submitted": "2026-12-14",
+        "status_updated": "2026-12-14"
+      }
+    },
+    {
       "id": "Lee2026StageSpecificMembrane",
       "type": "journal_article",
       "title": "Energy Benefits and Optimal Design Characteristics of Two-Stage CO2 Capture with Stage-Specific Membrane Properties",
